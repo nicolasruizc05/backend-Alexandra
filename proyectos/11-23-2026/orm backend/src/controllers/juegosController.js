@@ -36,7 +36,7 @@ class juegoController{
         let busca = await Juego.findByPk(id)
         if(busca){
             await busca.destroy()
-             return res.json({
+            return res.json({
                 mensaje:"Elemento eliminado"
             })
         }

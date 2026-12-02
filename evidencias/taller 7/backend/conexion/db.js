@@ -1,8 +1,8 @@
 let mysql = require('mysql2')
 let conexion = mysql.createConnection({
     host:'127.0.0.1',
-    user:'root',
-    password:'050998',
+    user:'adso',
+    password:'adso3312932',
     database:'Biblioteca',
     port:'3306'
 })

@@ -1,0 +1,10 @@
+let express = require('express')
+const rolController = require('../controllers/rolController')
+let rolRoute = express.Router()
+let rol = new rolController()
+rolRoute.post('/roles',rol.guardarRol)
+rolRoute.get('/roles',rol.listarRol)
+rolRoute.get('/roles/:idRol',rol.buscarIdRol)
+rolRoute.put('/roles/:idRol',rol.actualizarRol)
+rolRoute.delete('/roles/:idRol',rol.eliminarRol)
+module.exports = rolRoute

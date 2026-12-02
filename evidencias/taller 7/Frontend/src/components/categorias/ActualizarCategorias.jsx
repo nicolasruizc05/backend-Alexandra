@@ -47,7 +47,7 @@ export default function ActualizarCategorias(categoria,cerrarModal,consultarCate
 
                 
                 <Button type="submit" variant="primary">Actualizar categoria</Button>
-             </Form>
+            </Form>
         </Container>
     )
 }
