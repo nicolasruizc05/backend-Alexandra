@@ -43,3 +43,7 @@ estado varchar(20),
 foreign key (usuario_id) references usuarios(idUsuario),
 foreign key (libro_id) references libros(idLibro)
 );
+select * from usuarios;
+
+SELECT COUNT(*) AS total
+FROM Biblioteca.usuarios;

@@ -8,7 +8,9 @@ let usuario = new usuarioController()
 //next sirve para cuando se presenta un error en ruta, se ejecute la siguiente ruta, las autenticaciones se hace en las rutas
 function verificarT(req,res,next){
     let token = req.headers.authorization
-    jwt.verify(token,process.env.TOKEN_SECRET,(error,usuario)=>{
+    // Bearer ajsflkgsd
+    let tokenSB = token.split(' ')[1]
+    jwt.verify(tokenSB,process.env.TOKEN_SECRET,(error,usuario)=>{
         if(error){
             return res.json({mensaje:"Token invalido"})
         }
@@ -18,7 +20,7 @@ function verificarT(req,res,next){
         }
     })
 }
-usuarioRoute.post('/usuario',verificarT ,usuario.guardarUsuario)
+usuarioRoute.post('/usuario',usuario.guardarUsuario)
 usuarioRoute.get('/usuario',verificarT,usuario.listaUsuario)
 usuarioRoute.get('/usuario/:idUser',verificarT,usuario.buscarIdUsuario)
 usuarioRoute.put('/usuario/:idUser',verificarT,usuario.actualizarUsuario)

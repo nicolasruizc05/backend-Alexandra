@@ -31,4 +31,10 @@ let Usuarios = conexion.define('usuarios',{
     timestamps:false
 }
 )
+Usuarios.asociate=(models)=>{
+    Usuarios.belongsTo(models.Rol,{
+        foreignKey:"idRol",
+        as:"rol"
+    })
+}
 module.exports = Usuarios

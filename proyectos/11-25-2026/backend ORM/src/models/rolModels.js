@@ -1,5 +1,6 @@
 const { DataTypes } = require("sequelize");
 const conexion = require("../db/db");
+const Usuarios = require("./usuariosModels");
 
 let Rol = conexion.define('rol',{
     idRol:{
@@ -16,4 +17,11 @@ let Rol = conexion.define('rol',{
     tableName:'rol',
     timestamps:false
 })
+Rol.asociate=(models)=>{
+    Rol.hasMany(models.Usuarios,{
+        foreignKey:"idRol", 
+        as: "usuarios"
+    })
+}
+
 module.exports= Rol
