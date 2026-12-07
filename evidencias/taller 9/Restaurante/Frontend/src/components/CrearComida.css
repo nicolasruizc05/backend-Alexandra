@@ -1,0 +1,78 @@
+.pagina-crear-comida {
+    min-height: 100vh;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.contenedor-crear-comida {
+    max-width: 650px;
+    padding: 35px;
+    background-color: #FFFFFF;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.encabezado-crear-comida {
+    margin-bottom: 30px;
+}
+
+.encabezado-crear-comida span {
+    color: #B88B4A;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.encabezado-crear-comida h1 {
+    margin-top: 8px;
+    color: #315C4C;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.encabezado-crear-comida p {
+    color: #777777;
+    margin-bottom: 0;
+}
+
+.grupo-campo {
+    margin-bottom: 20px;
+}
+
+.grupo-campo .form-label {
+    color: #303632;
+    font-weight: 600;
+}
+
+.grupo-campo .form-control,
+.grupo-campo .form-select {
+    padding: 12px;
+    border: 1px solid #DDDDDD;
+    border-radius: 8px;
+}
+
+.grupo-campo .form-control:focus,
+.grupo-campo .form-select:focus {
+    border-color: #315C4C;
+    box-shadow: 0 0 0 0.2rem rgba(49, 92, 76, 0.12);
+}
+
+.grupo-campo .form-check-input:checked {
+    background-color: #315C4C;
+    border-color: #315C4C;
+}
+
+.boton-crear-comida {
+    width: 100%;
+    padding: 13px;
+    color: #FFFFFF;
+    background-color: #315C4C;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.boton-crear-comida:hover {
+    background-color: #254638;
+}

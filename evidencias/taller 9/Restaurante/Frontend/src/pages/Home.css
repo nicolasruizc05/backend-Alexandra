@@ -1,0 +1,166 @@
+/* ===== ESTILOS GENERALES ===== */
+
+.pagina-inicio.container {
+    --verde: #315C4C;
+    --arena: #E9B872;
+    --marfil: #F7F6F1;
+    --grafito: #303632;
+
+    width: 100%;
+    max-width: none;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+
+    background: var(--marfil);
+    color: var(--grafito);
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+.contenedor {
+    width: 90%;
+    max-width: 1100px;
+    padding: 0;
+    margin: 0 auto;
+}
+
+
+
+.barra-navegacion {
+    width: 100%;
+    padding: 20px 0;
+    border-bottom: 1px solid #E6E3DA;
+}
+
+.navegacion-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nombre-restaurante {
+    color: var(--verde);
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.enlaces-navegacion {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.enlaces-navegacion a {
+    color: var(--grafito);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.enlaces-navegacion a:hover {
+    color: var(--verde);
+}
+
+
+
+.boton {
+    display: inline-block;
+    padding: 13px 24px;
+    border-radius: 7px;
+
+    background: var(--verde);
+    color: white !important;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: background 0.2s;
+}
+
+.boton:hover {
+    background: #244638;
+}
+
+.boton-pequeno {
+    padding: 10px 18px;
+}
+
+
+
+.seccion-presentacion {
+    min-height: 520px;
+    padding: 65px 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.contenido-presentacion.container {
+    flex: 1;
+    max-width: 600px;
+    margin: 0;
+}
+
+.etiqueta {
+    color: var(--verde);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.contenido-presentacion h1 {
+    max-width: 550px;
+    margin-top: 22px;
+
+    color: var(--verde);
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+
+.acciones-presentacion.container {
+    flex: 0 0 auto;
+    width: auto;
+    margin: 0;
+
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.enlace-secundario {
+    color: var(--grafito);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.enlace-secundario:hover {
+    color: var(--verde);
+}
+
+
+
+.pie-pagina {
+    width: 100%;
+    margin-top: auto;
+    padding: 22px;
+
+    background: var(--verde);
+    color: white;
+    text-align: center;
+    font-size: 13px;
+}
+
+.pie-pagina p {
+    margin: 0;
+}
+

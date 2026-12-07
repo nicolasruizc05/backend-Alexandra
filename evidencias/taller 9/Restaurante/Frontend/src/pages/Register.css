@@ -1,0 +1,88 @@
+.pagina-register {
+    --verde: #315C4C;
+    --marfil: #F7F6F1;
+    --grafito: #303632;
+
+    min-height: 100vh;
+    min-width: 100%;
+    background: var(--marfil);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.contenedor-register {
+    width: 100%;
+    max-width: 450px;
+    background: white;
+    padding: 40px;
+    border: 1px solid #E6E3DA;
+    border-radius: 12px;
+}
+
+.nombre-restaurante {
+    color: var(--verde);
+    font-size: 21px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.encabezado-register {
+    margin: 35px 0 25px;
+}
+
+.encabezado-register span {
+    color: var(--verde);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.encabezado-register h1 {
+    color: var(--grafito);
+    margin-top: 10px;
+}
+
+.encabezado-register p {
+    color: #777;
+}
+
+.grupo-campo {
+    margin-bottom: 20px;
+}
+
+.grupo-campo .form-control {
+    padding: 12px;
+    border-radius: 7px;
+}
+
+.boton-register {
+    width: 100%;
+    background: var(--verde);
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 7px;
+    margin-top: 10px;
+}
+
+.boton-register:hover {
+    background: #254638;
+}
+
+.pie-register {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.pie-register p {
+    color: #777;
+    margin-bottom: 5px;
+}
+
+.pie-register a {
+    color: var(--verde);
+    font-weight: bold;
+    text-decoration: none;
+}

@@ -1,0 +1,83 @@
+.pagina-comidas {
+    min-height: 100vh;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.encabezado-comidas {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    gap: 20px;
+}
+
+.encabezado-comidas h1 {
+    color: #315C4C;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.encabezado-comidas p {
+    color: #777777;
+    margin-bottom: 0;
+}
+
+.boton-registrar {
+    background-color: #315C4C;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.boton-registrar:hover {
+    background-color: #254638;
+}
+
+.contenedor-tabla {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.contenedor-tabla thead th {
+    color: #315C4C;
+    white-space: nowrap;
+}
+
+.contenedor-tabla tbody td {
+    vertical-align: middle;
+}
+
+.boton-editar,
+.boton-eliminar {
+    padding: 7px 12px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    margin-right: 6px;
+}
+
+.boton-editar {
+    background-color: #315C4C;
+}
+
+.boton-eliminar {
+    background-color: #B94A48;
+}
+.boton-volver {
+    display: inline-block;
+    text-decoration: none;
+    color: #315C4C;
+    font-weight: bold;
+    margin-bottom: 15px;
+    transition: color 0.2s;
+}
+
+.boton-volver:hover {
+    color: #E9B872;
+}
