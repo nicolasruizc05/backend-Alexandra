@@ -36,5 +36,8 @@ const Comida = conexion.define('Comidas',{
         type:DataTypes.INTEGER,
         allowNull:false
     }
+},{
+    tableName:"Comidas",
+    timestamps:false
 })
 module.exports = Comida

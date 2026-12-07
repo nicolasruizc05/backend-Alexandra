@@ -22,7 +22,7 @@ const Usuario = conexion.define('Usuarios',{
         allowNull:false
     }
 },{
-    tableName:Usuarios,
+    tableName:"Usuarios",
     timestamps:false
 })
 module.exports=Usuario

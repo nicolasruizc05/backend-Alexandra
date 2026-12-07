@@ -21,7 +21,7 @@ class usuarioController{
             res.status(201).json({
                 mensaje:"Usuario registrado correctamente",
                 usuario:{
-                    id:nuevoUsuario.id,
+                    id:nuevoUsuario.Id,
                     nombre:nuevoUsuario.nombre,
                     correo:nuevoUsuario.correo
                 }
@@ -50,7 +50,7 @@ class usuarioController{
                 return res.status(401).json({mensaje:"Contraseña incorrecta"})
             }
             let token = jwt.sign({
-                id:usuario.id,
+                id:usuario.Id,
                 correo:usuario.correo
             },process.env.TOKEN_SECRET,{expiresIn:'1h'})
             res.status(200).json({mensaje:"Inicio de sesion exitoso",token})
